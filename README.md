@@ -43,6 +43,12 @@ Ce site a été développé dans le cadre de mon stage de recherche en éco-conc
 
 Ce site est conçu à des fins pédagogiques pour soutenir l'enseignement de l'éco-conception numérique. Il peut être utilisé par des étudiants, des enseignants, et des professionnels souhaitant approfondir leurs connaissances sur les bonnes pratiques de développement durable dans le numérique.
 
+### Comprendre la page avec le chatbot
+
+Ouvrez **Une question ?**, puis **Comprendre cette page** pour retrouver trois réponses courtes et des liens vers les sections utiles. **Retour à la conversation** permet de reprendre le fil. Chaque page contient sa propre aide, sans requête supplémentaire.
+
+L’aide couvre les neuf rubriques du menu (**Home**, **Quiz**, **Chiffres**, **Outils**, **Langages**, **Ateliers**, **Ressources**, **Débat** et **Terminologie**), ainsi que la [fiche Netflix](./pages/fiches/netflix.html) et l’[atelier ChatBot éco-conçu](./pages/en-pratique/atelier-chatbot.html).
+
 ## Contributions
 
 Référez vous a la documentation, pour contribuer de manière efficiente. [Contribution projet : Eco-conception](./CONTRIBUTION.MD)
@@ -77,6 +83,24 @@ Les contributions sont les bienvenues pour améliorer ce projet et enrichir son 
 - Documentation : [docs/contributions/simulateur-equipements.md](./docs/contributions/simulateur-equipements.md)
 
 [Pull request n° 46](https://github.com/courdier/ecoconception/pull/46)
+
+### Chatbot écoconçu et atelier interactif
+
+**Membres du groupe** — Teddy GREZE, Aya MEZIANI et Fanirininony ANDRIATOMBONTSOA.
+
+- Le chatbot se charge à la demande et propose, à la première ouverture, de découvrir l’atelier ou de commencer la conversation.
+- Dans le navigateur, il applique des règles de calcul ou reconnaît le sujet pour afficher une réponse préparée. En cas d’hésitation, il peut demander une précision ou proposer un extrait du site.
+- L’atelier permet d’essayer le chatbot, d’explorer l’effet du seuil de confiance sur les résultats des tests et de visualiser la compression du modèle.
+
+[Documentation du projet de groupe](./docs/contributions/chatbot-eco-concu.md)
+
+### Interface du chatbot — Aya MEZIANI
+
+- Participation à la réalisation de l’interface commune, avec le bouton « Une question ? », le panneau de conversation et l’affichage des suggestions.
+- Ajout d’une invitation à la première ouverture du chatbot pour découvrir l’atelier ou accéder directement à la conversation.
+- Mémorisation du choix dans le navigateur, gestion du focus clavier et ajustement du contraste du bouton « Découvrir l’atelier ».
+
+[Documentation de la contribution](./docs/contributions/interface-chatbot-aya-meziani.md) · [Pull request n° 53](https://github.com/courdier/ecoconception/pull/53)
 
 ## Licence
 
